@@ -137,7 +137,7 @@ its middle, never its end, where the reason is).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/abgeordnetenwatch-cli/blob/main/LICENSING.md)).
 Data: abgeordnetenwatch.de publishes it under CC0 1.0
 ([DATA_LICENSE.md](https://github.com/maschinenlesbar-org/abgeordnetenwatch-cli/blob/main/DATA_LICENSE.md)).

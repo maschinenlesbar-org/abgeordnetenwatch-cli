@@ -108,6 +108,5 @@ give it a `description` with concrete trigger phrases, and follow the
 
 ## License
 
-Code: [AGPL-3.0-or-later](LICENSE) © Sebastian Schürmann — see [LICENSING.md](LICENSING.md)
-for the dual-licensing / commercial option. Data: **CC0 1.0** by abgeordnetenwatch.de — see
+Code: [AGPL-3.0-or-later](LICENSE) © Sebastian Schürmann — see [LICENSING.md](LICENSING.md). Data: **CC0 1.0** by abgeordnetenwatch.de — see
 [DATA_LICENSE.md](DATA_LICENSE.md).

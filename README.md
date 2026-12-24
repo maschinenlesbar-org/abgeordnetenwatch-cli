@@ -237,5 +237,5 @@ See **[SKILLS.md](https://github.com/maschinenlesbar-org/abgeordnetenwatch-cli/b
 
 ## License
 
-Code: [AGPL-3.0-or-later](LICENSE) or a [commercial license](LICENSING.md).
+Code: [AGPL-3.0-or-later](LICENSE) — see [LICENSING.md](LICENSING.md).
 Data: **CC0 1.0** by abgeordnetenwatch.de — see [DATA_LICENSE.md](DATA_LICENSE.md).
