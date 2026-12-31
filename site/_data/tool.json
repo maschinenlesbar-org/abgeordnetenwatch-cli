@@ -1,0 +1,15 @@
+{
+  "repo": "abgeordnetenwatch-cli",
+  "bin": "abgeordnetenwatch",
+  "example": "abgeordnetenwatch get parties 2 --data-only",
+  "de": {
+    "title": "Abstimmungen und Nebeneinkünfte von Abgeordneten",
+    "by": "abgeordnetenwatch.de",
+    "text": "`abgeordnetenwatch` ruft Abgeordnete, Mandate, Ausschüsse, Abstimmungen und offengelegte Nebentätigkeiten von abgeordnetenwatch.de ab."
+  },
+  "en": {
+    "title": "Votes and side income of members of parliament",
+    "by": "abgeordnetenwatch.de",
+    "text": "`abgeordnetenwatch` returns members of parliament, mandates, committees, votes and disclosed side jobs from abgeordnetenwatch.de."
+  }
+}
