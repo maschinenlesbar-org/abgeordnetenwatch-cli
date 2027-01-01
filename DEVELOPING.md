@@ -93,6 +93,7 @@ tools/pack/          prepack/postpack: ship the client (dist/node_modules) and c
 tools/bump.mjs       version bump + commit + tag (npm run bump)
 tools/sbom/          the CycloneDX SBOM tool, own lockfile (release.yml's sbom job only)
 tsconfig.docs.json   TypeDoc only: the package entry, with the client read from its sources
+typedoc.json         TypeDoc only: the link from the API reference back to the tool's page
 openapi.yaml         full OpenAPI 3.0.3 description of the upstream API
 ```
 
